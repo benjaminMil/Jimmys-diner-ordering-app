@@ -1,0 +1,62 @@
+<html>
+  <head>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Smythe&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="index.css" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🍔</text></svg>"
+    />
+    <title>Jimmy’s Diner</title>
+  </head>
+  <body>
+    <header>
+      <h1>Jimmy’s Diner</h1>
+      <h2>The best burgers and pizzas in town.</h2>
+    </header>
+    <main>
+      <form id="payment-details">
+        <h3>Enter Card Details</h3>
+        <input
+          aria-label="name"
+          id="name-input"
+          placeholder="Enter your name"
+          required
+          type="text"
+          pattern="[A-Za-z ]+"
+        />
+        <input
+          aria-label="card number"
+          id="card-input"
+          placeholder="Enter 16-digit card number"
+          required
+          type="text"
+          inputmode="numeric"
+          pattern="\d{16}"
+          maxlength="16"
+        />
+        <input
+          aria-label="CVV"
+          id="cvv-input"
+          placeholder="Enter CVV"
+          required
+          type="text"
+          inputmode="numeric"
+          pattern="\d{3}"
+          maxlength="3"
+        />
+        <button class="button" type="submit" id="card-submit-btn">Pay</button>
+      </form>
+      <div id="menu-items"></div>
+    </main>
+    <footer>
+      <div id="your-order"></div>
+      <button id="complete-order-btn" class="button">Complete Order</button>
+    </footer>
+    <script src="index.js" type="module"></script>
+  </body>
+</html>
